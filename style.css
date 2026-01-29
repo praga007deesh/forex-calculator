@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: #e5e7eb;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 360px;
+  margin: 40px auto;
+  padding: 22px;
+  background: #020617;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 18px;
+  color: #22c55e;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  background: #020617;
+  color: #e5e7eb;
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #22c55e;
+}
+
+button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  border: none;
+  border-radius: 10px;
+  color: #020617;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mode-switch {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.mode-switch button {
+  background: #1e293b;
+  color: #e5e7eb;
+}
+
+.mode-switch button:hover {
+  background: #22c55e;
+  color: #020617;
+}
+
+.result {
+  margin-top: 18px;
+  padding: 14px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+}
+
+.result p {
+  margin: 6px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.result hr {
+  border: none;
+  border-top: 1px dashed #1e293b;
+}
+
+#profit {
+  color: #22c55e;
+  font-weight: 600;
+}
+
+#loss {
+  color: #ef4444;
+  font-weight: 600;
+}

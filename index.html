@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Forex Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Forex Calculator</h2>
+
+  <!-- MODE SWITCH -->
+  <div class="mode-switch">
+    <button onclick="setMode('price')">Price Mode</button>
+    <button onclick="setMode('pip')">Pip Mode</button>
+  </div>
+
+  <label>Pair</label>
+  <select id="pair">
+    <option>EURUSD</option>
+    <option>GBPUSD</option>
+    <option>USDJPY</option>
+    <option>USDCHF</option>
+    <option>USDCAD</option>
+    <option>AUDUSD</option>
+    <option>NZDUSD</option>
+    <option>XAUUSD</option>
+  </select>
+
+  <label>Lot Size</label>
+  <input type="number" id="lot" value="0.01" step="0.001">
+
+  <!-- PRICE MODE -->
+  <div id="priceMode">
+    <label>Entry Price</label>
+    <input type="number" id="entry" step="0.0001">
+
+    <label>Exit Price</label>
+    <input type="number" id="exit" step="0.0001">
+
+    <label>Stop Loss Price</label>
+    <input type="number" id="sl" step="0.0001">
+  </div>
+
+  <!-- PIP MODE -->
+  <div id="pipMode" style="display:none;">
+    <label>Profit Pips</label>
+    <input type="number" id="profitPips">
+
+    <label>Loss Pips</label>
+    <input type="number" id="lossPips">
+  </div>
+
+  <button onclick="calculate()">Calculate</button>
+
+  <div class="result">
+    <p>Pip Value ($): <span id="pipValue">0</span></p>
+    <hr>
+    <p>Profit ($): <span id="profit">0</span></p>
+    <p>Loss ($): <span id="loss">0</span></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
